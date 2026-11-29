@@ -21,7 +21,7 @@
                 "open_issues": 294,
                 "owner": "mislav",
                 "repo": "hub",
-                "stars": 22958,
+                "stars": 22957,
                 "topics": [
                   "git",
                   "github-api",
@@ -48,7 +48,7 @@
                 "open_issues": 294,
                 "owner": "mislav",
                 "repo": "hub",
-                "stars": 22958,
+                "stars": 22957,
                 "topics": [
                   "git",
                   "github-api",
@@ -90,7 +90,7 @@
                     "open_issues": 185,
                     "owner": "mathiasbynens",
                     "repo": "dotfiles",
-                    "stars": 31523,
+                    "stars": 31524,
                     "topics": [
                       "bash",
                       "dotfiles",
@@ -157,7 +157,7 @@
                 "open_issues": 16,
                 "owner": "github",
                 "repo": "gitignore",
-                "stars": 176477,
+                "stars": 176491,
                 "topics": [
                   "git",
                   "gitignore"
@@ -181,7 +181,7 @@
                 "open_issues": 6,
                 "owner": "unixorn",
                 "repo": "git-extra-commands",
-                "stars": 1176,
+                "stars": 1177,
                 "topics": [
                   "antigen",
                   "bash",
@@ -241,7 +241,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:34:57.666Z",
+    "last_updated": "2026-11-29T14:36:25.101Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of cool features of Git and GitHub.",
@@ -250,10 +250,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2024-04-15T20:15:56Z",
-      "open_issues": 50,
+      "open_issues": 51,
       "owner": "tiimgreen",
       "repo": "github-cheat-sheet",
-      "stars": 60655,
+      "stars": 60671,
       "topics": [
         "awesome",
         "awesome-list",
