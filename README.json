@@ -21,7 +21,7 @@
                 "open_issues": 294,
                 "owner": "mislav",
                 "repo": "hub",
-                "stars": 22957,
+                "stars": 22958,
                 "topics": [
                   "git",
                   "github-api",
@@ -48,7 +48,7 @@
                 "open_issues": 294,
                 "owner": "mislav",
                 "repo": "hub",
-                "stars": 22957,
+                "stars": 22958,
                 "topics": [
                   "git",
                   "github-api",
@@ -154,7 +154,7 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-24T22:37:32Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "github",
                 "repo": "gitignore",
                 "stars": 176491,
@@ -177,8 +177,8 @@
                 "id": 24296070,
                 "language": "Shell",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:01:58Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-30T09:52:21Z",
+                "open_issues": 11,
                 "owner": "unixorn",
                 "repo": "git-extra-commands",
                 "stars": 1177,
@@ -241,7 +241,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:36:25.101Z",
+    "last_updated": "2026-11-30T17:28:48.981Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of cool features of Git and GitHub.",
@@ -253,7 +253,7 @@
       "open_issues": 51,
       "owner": "tiimgreen",
       "repo": "github-cheat-sheet",
-      "stars": 60671,
+      "stars": 60702,
       "topics": [
         "awesome",
         "awesome-list",
